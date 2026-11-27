@@ -1,6 +1,6 @@
-# 👩🏻‍💻 Thiago Loreto
+# Thiago Loreto
 
-**`Quality Assurance Specialist`**
+**`Senior Quality Engineer / SDET`**
 
 Senior Quality Engineer with over 10 years of experience designing automation frameworks and scalable quality strategies for Web, Mobile, APIs, Data Platforms and AI-powered applications. My expertise spans Playwright, Python, Robot Framework, Selenium, Azure DevOps, Docker, CI/CD and cloud-native testing environments. Recently I've been focused on AI Quality Engineering, building automated evaluation frameworks for LLMs and AI Agents using DeepEval, Claude Code, MCP integrations and modern Quality Engineering practices. I enjoy solving complex engineering problems, improving development workflows, and helping organizations deliver reliable, scalable, production-ready software through automation and continuous quality.
 
@@ -36,7 +36,7 @@ Senior Quality Engineer with over 10 years of experience designing automation fr
 
 ---
 
-### 🤖 Programm Languages
+### Programming Languages
 
 <img 
     align="left" 
@@ -92,7 +92,7 @@ Senior Quality Engineer with over 10 years of experience designing automation fr
 
 ---
 
-### 🤖 Most relevant tecnnologies
+### Technical Skills
 
 <img
     align="left"
@@ -223,7 +223,7 @@ Senior Quality Engineer with over 10 years of experience designing automation fr
 
 
 
-### 📊 Estatísticas
+### GitHub Statistics
 
 <p>
   <img 
